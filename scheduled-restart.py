@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import List
 
 # ====== EDIT THESE SETTINGS ======
-RESTART_TIMES = ["09:30", "14:00", "22:00"]   # 3 shifts, 24-hour HH:MM
+RESTART_TIMES = ["09:30", "16:00", "21:00"]   # 3 shifts, 24-hour HH:MM
 FOLDERS_TO_DELETE = ["~/RFSAC"]              # "~/RFSAC" = home folder path; a plain name = Desktop folder
 PERMANENT_DELETE = True                      # True = delete forever (no Trash), False = move to Trash
 WARN_MINUTES = 5                             # popup appears this many minutes before
