@@ -24,7 +24,7 @@ jobs:
         run: python -m pip install pyinstaller
 
       - name: Build the .app
-        run: pyinstaller --windowed --name "Scheduled Restart" scheduled_restart_live.py
+        run: pyinstaller --windowed --name "Scheduled Restart" scheduled-restart.py
 
       - name: Zip the app (keeps Mac file settings)
         run: ditto -c -k --keepParent "dist/Scheduled Restart.app" ScheduledRestart-mac.zip
